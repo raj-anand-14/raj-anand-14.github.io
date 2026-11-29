@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-11-29",
+  "topic_ta": "இந்திய பெண்கள் ஹாக்கி அணி 4வது முறை ஆசிய சாம்பியன்ஸ் டிராபி வென்றது (சீனாவை 3-1 என வீழ்த்தி)",
+  "topic_en": "India women win a record 4th Asian Champions Trophy hockey title (beat China 3-1)",
+  "links": [
+   {
+    "label": "பைனல் செய்தி · Final match report (Hockey India)",
+    "url": "https://hockeyindia.org/news/indian-womens-hockey-team-crowns-historic-year-with-record-fourth-asian-champions-trophy-title-in-bhopal"
+   },
+   {
+    "label": "பைனல் ஹைலைட்ஸ் · Final highlights video",
+    "url": "https://hockeyindia.org/videos/china-vs-india-match-20-highlights-gold-medal-mp-womens-asian-champions-trophy-2026"
+   },
+   {
+    "label": "ஹாக்கி இந்தியா · Hockey India website",
+    "url": "https://www.hockeyindia.org/"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/IV5wXzGG3qs"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/DJuf1Ax1JQg"
+   }
+  ],
+  "source": "Hockey India, 28 Nov 2026"
+ },
+ {
   "date": "2026-11-28",
   "topic_ta": "சென்னை ஆட்டோ ஓட்டுநர்களில் 70% பேர் மின்சார ஆட்டோவுக்கு மாற விரும்புகின்றனர் (CAG ஆய்வு, 1,008 ஓட்டுநர்கள்)",
   "topic_en": "70% of Chennai auto drivers want to switch to electric autos (CAG survey of 1,008 drivers)",
