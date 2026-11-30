@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-11-30",
+  "topic_ta": "சென்னை மெட்ரோ பேஸ் 2: நிறுவனங்கள், மருத்துவமனைகள், கல்வி நிறுவனங்கள் நடை மேம்பாலம் மூலம் நிலையங்களுடன் இணைய அழைப்பு",
+  "topic_en": "Chennai Metro Phase II invites firms, hospitals and colleges to link buildings to stations via foot overbridges",
+  "links": [
+   {
+    "label": "மெட்ரோ பேஸ் 2 · Chennai Metro Phase II (CMRL)",
+    "url": "https://chennaimetrorail.org/phase-2/"
+   },
+   {
+    "label": "திட்ட நிலை · CMRL Project Status",
+    "url": "https://chennaimetrorail.org/project-status-2/"
+   },
+   {
+    "label": "மெட்ரோ செயலி (Android) · Chennai Metro Rail app (Android)",
+    "url": "https://play.google.com/store/apps/details?id=org.chennaimetrorail.appv1"
+   },
+   {
+    "label": "மெட்ரோ செயலி (iPhone) · Chennai Metro Rail app (iPhone)",
+    "url": "https://apps.apple.com/in/app/chennai-metro-rail/id1204693283"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/k24NQ7CANfw"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/Bhx51ip4bYo"
+   }
+  ],
+  "source": "DT Next, 28 Nov 2026"
+ },
+ {
   "date": "2026-11-29",
   "topic_ta": "இந்திய பெண்கள் ஹாக்கி அணி 4வது முறை ஆசிய சாம்பியன்ஸ் டிராபி வென்றது (சீனாவை 3-1 என வீழ்த்தி)",
   "topic_en": "India women win a record 4th Asian Champions Trophy hockey title (beat China 3-1)",
