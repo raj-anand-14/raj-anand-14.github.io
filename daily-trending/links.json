@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-02",
+  "topic_ta": "தமிழ்நாட்டில் 70 வயது நிரம்பிய அனைவருக்கும் இலவச மருத்துவக் காப்பீடு: 38 லட்சம் முதியோர், 2,168 மருத்துவமனைகள்",
+  "topic_en": "Tamil Nadu launches free health insurance for everyone aged 70+: 38 lakh seniors, 2,168 hospitals",
+  "links": [
+   {
+    "label": "முதலமைச்சரின் விரிவான மருத்துவக் காப்பீடு · CMCHIS official website",
+    "url": "https://www.cmchistn.com/"
+   },
+   {
+    "label": "பதிவு செய்வது எப்படி · How to enrol (CMCHIS)",
+    "url": "https://www.cmchistn.com/enrollment/how-to-enroll"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/uRiZBSA2EAs"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/33Ud4fWN3Ck"
+   }
+  ],
+  "source": "DT Next, AIR News, 1 Dec 2026"
+ },
+ {
   "date": "2026-12-01",
   "topic_ta": "அமெரிக்க ரோபோ அறுவை சிகிச்சை நிறுவனம் Intuitive, ஒரகடத்தில் ₹820 கோடிக்கு மேல் முதலீட்டில் இந்தியாவின் முதல் ஆலை",
   "topic_en": "Intuitive picks Tamil Nadu for its first India da Vinci surgical robot factory, investing over Rs 820 crore at Oragadam",
