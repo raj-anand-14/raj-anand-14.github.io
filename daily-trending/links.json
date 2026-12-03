@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-03",
+  "topic_ta": "ஐ.நா. அறிக்கை: மனித வளர்ச்சியில் இந்தியா முதல்முறையாக 'உயர்' பிரிவில் — குறியீடு 0.700, 193 நாடுகளில் 127-வது இடம்",
+  "topic_en": "UN report: India enters the 'high human development' category for the first time — HDI 0.700, ranked 127th of 193",
+  "links": [
+   {
+    "label": "மனித வளர்ச்சி அறிக்கை 2026 · Human Development Report 2026 (UNDP)",
+    "url": "https://hdr.undp.org/content/human-development-report-2026"
+   },
+   {
+    "label": "நாடுகளின் தரவு · Country Insights, 193 countries (UNDP)",
+    "url": "https://hdr.undp.org/data-center/country-insights"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/Vr6xNAJeq1g"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/QaYUEJ53TfQ"
+   }
+  ],
+  "source": "UNDP HDR 2026 / The Daily Pioneer, 1 Dec 2026"
+ },
+ {
   "date": "2026-12-02",
   "topic_ta": "தமிழ்நாட்டில் 70 வயது நிரம்பிய அனைவருக்கும் இலவச மருத்துவக் காப்பீடு: 38 லட்சம் முதியோர், 2,168 மருத்துவமனைகள்",
   "topic_en": "Tamil Nadu launches free health insurance for everyone aged 70+: 38 lakh seniors, 2,168 hospitals",
