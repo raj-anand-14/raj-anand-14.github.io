@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-04",
+  "topic_ta": "இஸ்ரோ மீத்தேன் எஞ்சின் கேஸ் ஜெனரேட்டர் 200 விநாடி சோதனை வெற்றி (மகேந்திரகிரி)",
+  "topic_en": "ISRO tests methane engine gas generator for 200 seconds at Mahendragiri",
+  "links": [
+   {
+    "label": "ISRO செய்தி வெளியீடு · ISRO press release",
+    "url": "https://www.isro.gov.in/Gas_Generator_for_high_thrust_LOX_Methane_engine.html"
+   },
+   {
+    "label": "ISRO மீத்தேன் எஞ்சின் · ISRO LOX-Methane engine",
+    "url": "https://www.isro.gov.in/LOX_Methane_engine.html"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/ANtb2wTCpTo"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/WEKZ-VCU8Ls"
+   }
+  ],
+  "source": "ISRO, 14 Nov 2026"
+ },
+ {
   "date": "2026-12-03",
   "topic_ta": "ஐ.நா. அறிக்கை: மனித வளர்ச்சியில் இந்தியா முதல்முறையாக 'உயர்' பிரிவில் — குறியீடு 0.700, 193 நாடுகளில் 127-வது இடம்",
   "topic_en": "UN report: India enters the 'high human development' category for the first time — HDI 0.700, ranked 127th of 193",
