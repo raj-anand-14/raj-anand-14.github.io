@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-05",
+  "topic_ta": "அரசு நலத்திட்ட தகவல் 22 மொழிகளில்: Samajik Sahayak AI சாட்போட், 33 போர்டல்கள் SAMAVESH தளத்தில்",
+  "topic_en": "Samajik Sahayak AI chatbot gives welfare scheme info in 22 languages; 33 portals on one SAMAVESH platform",
+  "links": [
+   {
+    "label": "Samajik Sahayak சாட்போட் · Samajik Sahayak chatbot (DoSJE website)",
+    "url": "https://www.dosje.gov.in/"
+   },
+   {
+    "label": "SAMAVESH போர்டல்கள் · SAMAVESH citizen portals",
+    "url": "https://www.dosje.gov.in/samavesh-citizen-portals/"
+   },
+   {
+    "label": "e-Anudaan 2.0 போர்டல் · e-Anudaan 2.0 portal",
+    "url": "https://eanudaan.dosje.gov.in/"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/E1ZLqZoW3F0"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/oJjWftQ8e7g"
+   }
+  ],
+  "source": "PIB, 25 Nov 2026; Mumbai Tribune, 3 Dec 2026"
+ },
+ {
   "date": "2026-12-04",
   "topic_ta": "இஸ்ரோ மீத்தேன் எஞ்சின் கேஸ் ஜெனரேட்டர் 200 விநாடி சோதனை வெற்றி (மகேந்திரகிரி)",
   "topic_en": "ISRO tests methane engine gas generator for 200 seconds at Mahendragiri",
