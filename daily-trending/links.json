@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-06",
+  "topic_ta": "மின்சார ஆட்டோவுக்கு ₹75,000, CNG மாற்றத்துக்கு ₹30,000 மானியம் – 2,000 ஓட்டுநர்கள்",
+  "topic_en": "Tamil Nadu: ₹75,000 subsidy for electric autos, ₹30,000 for CNG conversion – 2,000 drivers",
+  "links": [
+   {
+    "label": "நல வாரிய பதிவு · Welfare board registration (TNUWWB)",
+    "url": "https://tnuwwb.tn.gov.in/"
+   },
+   {
+    "label": "தொழிலாளர் துறை நல வாரியங்கள் · Labour Dept welfare boards",
+    "url": "https://labour.tn.gov.in/uwwb"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/ijoPWSVKN58"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/hueOeZs2Bo0"
+   }
+  ],
+  "source": "DT Next, 5 Dec 2026"
+ },
+ {
   "date": "2026-12-05",
   "topic_ta": "அரசு நலத்திட்ட தகவல் 22 மொழிகளில்: Samajik Sahayak AI சாட்போட், 33 போர்டல்கள் SAMAVESH தளத்தில்",
   "topic_en": "Samajik Sahayak AI chatbot gives welfare scheme info in 22 languages; 33 portals on one SAMAVESH platform",
