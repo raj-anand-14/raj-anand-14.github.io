@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-08",
+  "topic_ta": "உலக செஸ் சாம்பியன்ஷிப்: 11-வது ஆட்டத்தில் சிந்தரோவை வீழ்த்தினார் குகேஷ் (6-5)",
+  "topic_en": "World Chess Championship: Gukesh beats Sindarov in Game 11 to cut the lead to 6-5",
+  "links": [
+   {
+    "label": "FIDE போட்டி அட்டவணை & பரிசு · FIDE match schedule, format & prize fund",
+    "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/dECwIdOya1M"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/5jtYVlBzkHk"
+   }
+  ],
+  "source": "ChessBase India / ETV Bharat, 7 Dec 2026"
+ },
+ {
   "date": "2026-12-07",
   "topic_ta": "FIA கார்டிங் ஷூட்அவுட்டில் சென்னையின் 13 வயது ரிவான் தேவ் 2-வது இடம்",
   "topic_en": "Chennai's 13-year-old Rivaan Dev Preetham finishes 2nd at the FIA Karting Shootout",
