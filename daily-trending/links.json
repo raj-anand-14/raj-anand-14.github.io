@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-09",
+  "topic_ta": "தேசிய ஓய்வூதியம் பெறுவோருக்கு டிசம்பர் 31-க்குள் பயோமெட்ரிக் சரிபார்ப்பு கட்டாயம்",
+  "topic_en": "Biometric verification mandatory by Dec 31 for national pension beneficiaries",
+  "links": [
+   {
+    "label": "BSA செயலி (Android) · BSA app (Android)",
+    "url": "https://play.google.com/store/apps/details?id=com.adhaar.bsa"
+   },
+   {
+    "label": "BSA செயலி (iPhone) · BSA app (iPhone)",
+    "url": "https://apps.apple.com/in/app/beneficiary-satyapan-app-bsa/id6748211851"
+   },
+   {
+    "label": "AadhaarFaceRD செயலி (Android) · AadhaarFaceRD app (Android)",
+    "url": "https://play.google.com/store/apps/details?id=in.gov.uidai.facerd"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/_ykZrLZOBHM"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/XpfPWJMNMCA"
+   }
+  ],
+  "source": "DT Next, 8 Dec 2026"
+ },
+ {
   "date": "2026-12-08",
   "topic_ta": "உலக செஸ் சாம்பியன்ஷிப்: 11-வது ஆட்டத்தில் சிந்தரோவை வீழ்த்தினார் குகேஷ் (6-5)",
   "topic_en": "World Chess Championship: Gukesh beats Sindarov in Game 11 to cut the lead to 6-5",
