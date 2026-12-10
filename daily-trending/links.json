@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-10",
+  "topic_ta": "BWF உலக டூர் ஃபைனல்ஸ்: உலக நம்பர் 1-ஐ வீழ்த்திய லக்ஷ்யா சென்",
+  "topic_en": "BWF World Tour Finals: Lakshya Sen beats world No. 1",
+  "links": [
+   {
+    "label": "இந்திய பேட்மிண்டன் சங்கம் · Badminton Association of India",
+    "url": "https://www.badmintonindia.org/"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/_ghEeBjaPYE"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/qVV8Cm-WbD8"
+   }
+  ],
+  "source": "ANI (Asianet Newsable), 9 Dec 2026"
+ },
+ {
   "date": "2026-12-09",
   "topic_ta": "தேசிய ஓய்வூதியம் பெறுவோருக்கு டிசம்பர் 31-க்குள் பயோமெட்ரிக் சரிபார்ப்பு கட்டாயம்",
   "topic_en": "Biometric verification mandatory by Dec 31 for national pension beneficiaries",
