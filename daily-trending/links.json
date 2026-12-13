@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-12",
+  "topic_ta": "EV சார்ஜிங் நிலையங்களுக்கு ₹50 கோடி மானியம் – 20,000 நிலையங்கள், 25% மானியம்",
+  "topic_en": "₹50 crore subsidy for 20,000 public EV charging stations in Tamil Nadu – 25% of connection charges",
+  "links": [
+   {
+    "label": "TNEV செயலி (Android) · TNEV app (Android)",
+    "url": "https://play.google.com/store/apps/details?id=com.tngecl.evcharging"
+   },
+   {
+    "label": "TNEV செயலி (iPhone) · TNEV app (iPhone)",
+    "url": "https://apps.apple.com/in/app/tnev/id6756082601"
+   },
+   {
+    "label": "TNGECL – TNEV செயலி விவரம் · TNEV app details",
+    "url": "https://www.tngecl.org/en/greenenergy/mobile-app-policy/"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/H-z4kerljFo"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/o_sPQpj_Mh4"
+   }
+  ],
+  "source": "DT Next, 11 Dec 2026"
+ },
+ {
   "date": "2026-12-11",
   "topic_ta": "பிக் பாஷ் லீக் நாளை சென்னை சேப்பாக்கத்தில் தொடக்கம் – ஆஸ்திரேலியாவுக்கு வெளியே முதல் BBL போட்டி",
   "topic_en": "Big Bash League opens at Chennai's Chepauk on 12 Dec – first BBL match outside Australia",
