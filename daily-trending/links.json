@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-21",
+  "topic_ta": "இலங்கையை 9 விக்கெட்டில் வீழ்த்தி இந்தியா ஒருநாள் தொடர் வெற்றி (2-1) – கில் 172*, கோலி 107*",
+  "topic_en": "India beat Sri Lanka by 9 wickets to win the ODI series 2-1 – Gill 172*, Kohli 107*",
+  "links": [
+   {
+    "label": "BCCI ஸ்கோர்கார்டு · BCCI scorecard (3rd ODI)",
+    "url": "https://www.bcci.tv/matches/1297d057-4e14-4fc6-a1f1-236cd5a81649/india-vs-sri-lanka"
+   },
+   {
+    "label": "BCCI செயலி (Android) · BCCI app (Android)",
+    "url": "https://play.google.com/store/apps/details?id=tv.bcci"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/t8OtAgX7Wfk"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/cRwfSZ1OYUs"
+   }
+  ],
+  "source": "AP, BCCI, 19 Dec 2026"
+ },
+ {
   "date": "2026-12-20",
   "topic_ta": "முதியோருக்கு இலவச MTC பஸ் டோக்கன் – டிசம்பர் 21 முதல்",
   "topic_en": "Free MTC bus tokens for Chennai seniors (60+) from Dec 21",
