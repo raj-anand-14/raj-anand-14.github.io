@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-24",
+  "topic_ta": "சென்னையில் Total Chess உலக சாம்பியன்ஷிப் டூர் முதல் சுற்று – மார்ச் 2027",
+  "topic_en": "Chennai to host the first round of the Total Chess World Championship Tour – March 2027",
+  "links": [
+   {
+    "label": "Total Chess அறிவிப்பு · Total Chess announcement",
+    "url": "https://www.totalchess.com/news/chennai-home-of-viswanathan-anand-to-host-inaugural-round-of-ttotal-chess-world-championship-tour-in-march-2027"
+   },
+   {
+    "label": "FIDE · Tour announcement",
+    "url": "https://www.fide.com/norway-chess-launches-new-world-championship-approved-by-fide/"
+   },
+   {
+    "label": "SDAT தமிழ்நாடு · SDAT Tamil Nadu",
+    "url": "https://www.sdat.tn.gov.in/"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/flPuYysluI0"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/jIiQtLSvSsI"
+   }
+  ],
+  "source": "Total Chess press release & DT Next, 23 Dec 2026"
+ },
+ {
   "date": "2026-12-23",
   "topic_ta": "தமிழ்நாடு: 64 ஸ்டார்ட்அப்களுக்கு ₹12.34 கோடி நிதி (TANSEED 8.0 + விண்வெளி தொழில்நுட்ப நிதி)",
   "topic_en": "Tamil Nadu: ₹12.34 crore for 64 startups (TANSEED 8.0 + Space Tech Fund)",
