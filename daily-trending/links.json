@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-25",
+  "topic_ta": "சென்னை மெட்ரோ 2ஆம் கட்டம்: ₹140 கோடியில் 4 கூடுதல் சுரங்க இயந்திரங்கள் — மொத்தம் 27, இந்தியாவிலேயே அதிகம்",
+  "topic_en": "Chennai Metro Phase II adds 4 tunnel boring machines (₹140 crore) — 27 in all, the most by any Indian metro",
+  "links": [
+   {
+    "label": "சென்னை மெட்ரோ இணையதளம் · Chennai Metro Rail (CMRL) website",
+    "url": "https://chennaimetrorail.org/"
+   },
+   {
+    "label": "CMRL செயலி (Android) · CMRL app (Android)",
+    "url": "https://play.google.com/store/apps/details?id=org.chennaimetrorail.appv1"
+   },
+   {
+    "label": "CMRL செயலி (iPhone) · CMRL app (iPhone)",
+    "url": "https://apps.apple.com/in/app/chennai-metro-rail/id1204693283"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/5wBRFdVKuzQ"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/WgEAUNyOkaI"
+   }
+  ],
+  "source": "DT Next, 24 Dec 2026"
+ },
+ {
   "date": "2026-12-24",
   "topic_ta": "சென்னையில் Total Chess உலக சாம்பியன்ஷிப் டூர் முதல் சுற்று – மார்ச் 2027",
   "topic_en": "Chennai to host the first round of the Total Chess World Championship Tour – March 2027",
