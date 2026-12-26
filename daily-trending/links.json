@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-26",
+  "topic_ta": "மத்ஸ்யா 6000: வங்கக் கடலில் 503 மீட்டர் ஆழம் சென்ற இந்திய நீர்மூழ்கி (சென்னை NIOT)",
+  "topic_en": "Matsya 6000: India's submersible reaches 503 m in the Bay of Bengal (NIOT Chennai)",
+  "links": [
+   {
+    "label": "NIOT சென்னை · NIOT Chennai",
+    "url": "https://www.niot.res.in/"
+   },
+   {
+    "label": "புவி அறிவியல் அமைச்சகம் · Ministry of Earth Sciences",
+    "url": "https://moes.gov.in/"
+   },
+   {
+    "label": "ஆகாசவாணி செய்தி · News On AIR: Matsya 6000 trial",
+    "url": "https://newsonair.gov.in/indias-indigenous-human-scientific-submersible-matsya-6000-successfully-completes-uncrewed-open-ocean-trials-in-bay-of-bengal/"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/kplgYd6q558"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/ENJEUnQzBEc"
+   }
+  ],
+  "source": "DT Next, 25 Dec 2026"
+ },
+ {
   "date": "2026-12-25",
   "topic_ta": "சென்னை மெட்ரோ 2ஆம் கட்டம்: ₹140 கோடியில் 4 கூடுதல் சுரங்க இயந்திரங்கள் — மொத்தம் 27, இந்தியாவிலேயே அதிகம்",
   "topic_en": "Chennai Metro Phase II adds 4 tunnel boring machines (₹140 crore) — 27 in all, the most by any Indian metro",
