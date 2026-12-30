@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-30",
+  "topic_ta": "சென்னையின் பிரணவ் உலக ரேபிட் செஸ் சாம்பியன் – 13 சுற்றுகளில் 10 புள்ளிகள், ஒரு தோல்வியும் இல்லை",
+  "topic_en": "Chennai's Pranav is World Rapid Chess Champion – 10 points from 13 rounds, unbeaten",
+  "links": [
+   {
+    "label": "FIDE செய்தி · FIDE report (World Rapid 2026)",
+    "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+   },
+   {
+    "label": "FIDE உலக ரேபிட் & பிளிட்ஸ் · FIDE World Rapid & Blitz",
+    "url": "https://worldrapidandblitz.fide.com/"
+   }
+  ],
+  "videos": [
+   {
+    "label": "தமிழ் Short",
+    "url": "https://youtube.com/shorts/rdnGglXDtWU"
+   },
+   {
+    "label": "English Short",
+    "url": "https://youtube.com/shorts/EezhTFrf_xs"
+   }
+  ],
+  "source": "FIDE, PTI (DT Next), 28-29 Dec 2026"
+ },
+ {
   "date": "2026-12-28",
   "topic_ta": "இலங்கையை 3-0 என வீழ்த்தி இந்தியா டி20 தொடர் வெற்றி – சூர்யவன்ஷி 25 பந்தில் 66, ஒரே போட்டியில் 39 சிக்ஸர்",
   "topic_en": "India sweep Sri Lanka 3-0 in the T20I series – Sooryavanshi 66 off 25, 39 sixes in one match",
